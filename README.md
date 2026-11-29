@@ -102,4 +102,4 @@ cd ~/Desktop/gwk-ai-video-tools && claude
 
 ---
 
-Grow With Khalaf · RobustVideoMatting و Whisper و Remotion و ffmpeg و Runway ملك أصحابهم، و install.sh بينزّلهم من مصادرهم الرسمية.
+Grow With Khalaf · RobustVideoMatting و Whisper و Remotion و ffmpeg و Runway ملك أصحابهم، و install.sh بينزّل الأدوات المجانية من مصادرها الرسمية.
