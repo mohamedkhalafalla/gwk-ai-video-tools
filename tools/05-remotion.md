@@ -51,12 +51,12 @@ npm run studio
 
 **صورة لكل المشاهد قبل الـ render** (أسرع بكتير)
 ```bash
-bash ~/Desktop/ai-video-tools/scripts/sheet.sh .
+bash ~/Desktop/gwk-ai-video-tools/scripts/sheet.sh .
 ```
 
 **الـ render النهائي** (الريل + الكفر + التشيك)
 ```bash
-bash ~/Desktop/ai-video-tools/scripts/render.sh .
+bash ~/Desktop/gwk-ai-video-tools/scripts/render.sh .
 ```
 
 **أو من غير الاسكريبت**
